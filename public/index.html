@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOLPERU | Sistema de Elecciones</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a class="logo" href="index.html">SOLPERU<span>Sistema de Elecciones</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="activo"><i class="bi bi-house-door"></i> Inicio</a></li>
+        <li><a href="procesos.html"><i class="bi bi-clipboard-check"></i> Proceso</a></li>
+        <li><a href="trabajadores.html"><i class="bi bi-people"></i> Trabajadores</a></li>
+        <li><a href="sufragios.html"><i class="bi bi-check2-square"></i> Sufragio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner-inicio">
+      <div class="banner-texto">
+        <p class="etiqueta">SOLPERU · ELECCIONES INTERNAS</p>
+        <h1>Tu participación construye nuestro futuro</h1>
+        <p>Consulta los procesos electorales y participa en la elección de tus representantes.</p>
+        <a href="sufragios.html" class="btn-principal"><i class="bi bi-check2-square"></i> Participar en la votación</a>
+      </div>
+      <div class="banner-imagen">
+        <img src="images/banner-elecciones.png" alt="Ilustración de trabajadores participando en una elección">
+      </div>
+    </section>
+
+    <section class="modulos">
+      <h2><i class="bi bi-grid"></i> Módulos del sistema</h2>
+      <div class="contenedor-modulos">
+        <article class="modulo">
+          <i class="bi bi-clipboard-check icono-modulo"></i>
+          <h3>Procesos electorales</h3>
+          <p>Consulta los procesos, candidatos y sus propuestas.</p>
+          <a href="procesos.html">Ver procesos <i class="bi bi-arrow-right"></i></a>
+        </article>
+        <article class="modulo">
+          <i class="bi bi-people icono-modulo"></i>
+          <h3>Trabajadores</h3>
+          <p>Registra y consulta la información del personal.</p>
+          <a href="trabajadores.html">Ver trabajadores <i class="bi bi-arrow-right"></i></a>
+        </article>
+        <article class="modulo">
+          <i class="bi bi-check2-square icono-modulo"></i>
+          <h3>Sufragio</h3>
+          <p>Valida tu DNI y registra tu voto de manera segura.</p>
+          <a href="sufragios.html">Ingresar al sufragio <i class="bi bi-arrow-right"></i></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="modulos resultados-inicio">
+      <h2><i class="bi bi-bar-chart"></i> Resultados de los procesos</h2>
+      <p class="texto-ayuda">Los resultados se muestran por proceso electoral.</p>
+      <div id="resultadosInicio"><p>Cargando resultados...</p></div>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2026 SOLPERU - Sistema de Elecciones.</p></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

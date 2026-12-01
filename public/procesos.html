@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLPERU - Procesos Electorales</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                SOLPERU
+                <span>Sistema de Elecciones</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="bi bi-house-door"></i> Inicio</a></li>
+                <li><a href="procesos.html" class="activo"><i class="bi bi-clipboard-check"></i> Proceso</a></li>
+                <li><a href="trabajadores.html"><i class="bi bi-people"></i> Trabajadores</a></li>
+                <li><a href="sufragios.html"><i class="bi bi-check2-square"></i> Sufragio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <section class="titulo-pagina">
+            <h1>Procesos Electorales</h1>
+            <p>Consulta los procesos electorales de SOLPERU.</p>
+        </section>
+
+        <section class="seccion-contenido">
+            <h2>Procesos registrados</h2>
+
+            <div id="listaProcesos">
+                <p>Los procesos electorales se mostrarán aquí.</p>
+            </div>
+        </section>
+
+        <section class="seccion-contenido">
+            <h2>Gestionar candidatura</h2>
+            <p class="texto-ayuda">Para editar, seleccione una candidatura existente. Su DNI queda fijo; solo puede cambiar el eslogan, la foto y las propuestas.</p>
+            <form id="formCandidato" enctype="multipart/form-data">
+                <div class="grupo-formulario">
+                    <label for="candidato_existente_id">Candidatura existente (opcional):</label>
+                    <select id="candidato_existente_id" name="candidato_existente_id">
+                        <option value="">Nueva candidatura</option>
+                    </select>
+                </div>
+                <div class="grupo-formulario">
+                    <label for="candidato_proceso_id">Proceso electoral:</label>
+                    <select id="candidato_proceso_id" name="proceso_id" required>
+                        <option value="">Seleccione un proceso</option>
+                    </select>
+                </div>
+                <div class="grupo-formulario">
+                    <label for="candidato_trabajador_id">Trabajador (DNI y nombre):</label>
+                    <select id="candidato_trabajador_id" name="trabajador_id" required>
+                        <option value="">Seleccione un trabajador</option>
+                    </select>
+                    <small id="ayudaTrabajadorCandidato" class="ayuda-campo">Al editar, el trabajador y su DNI no se pueden cambiar.</small>
+                </div>
+                <input type="hidden" id="candidato_trabajador_id_fijo" name="trabajador_id" disabled>
+                <div class="grupo-formulario">
+                    <label for="candidato_slogan">Eslogan:</label>
+                    <input id="candidato_slogan" name="slogan" maxlength="150" required>
+                </div>
+                <div class="grupo-formulario">
+                    <label for="candidato_foto">Fotografía (JPG, PNG o WEBP; máximo 3 MB):</label>
+                    <input type="file" id="candidato_foto" name="foto" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp">
+                </div>
+                <fieldset class="grupo-propuestas">
+                    <legend>Propuestas (mínimo 3)</legend>
+                    <div class="grupo-formulario">
+                        <label for="propuesta_1">Propuesta 1:</label>
+                        <input id="propuesta_1" name="propuestas" maxlength="255" required>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="propuesta_2">Propuesta 2:</label>
+                        <input id="propuesta_2" name="propuestas" maxlength="255" required>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="propuesta_3">Propuesta 3:</label>
+                        <input id="propuesta_3" name="propuestas" maxlength="255" required>
+                    </div>
+                </fieldset>
+                <button type="submit" class="btn-principal">Guardar candidato</button>
+                <p id="mensajeCandidato" role="status"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SOLPERU - Sistema de Elecciones.</p>
+    </footer>
+    <script src="js/proceso.js"></script>
+
+</body>
+</html>
