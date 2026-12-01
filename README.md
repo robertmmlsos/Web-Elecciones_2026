@@ -1,3 +1,9 @@
+
+mi resopitorio Robert Isidro
+https://github.com/robertmmlsos/Web-Elecciones_2026.git
+
+
+
 # SOLPERU - Sistema de Elecciones
 
 Aplicación Node.js + Express + MySQL para la gestión de procesos, trabajadores, candidatos, propuestas y sufragios.
