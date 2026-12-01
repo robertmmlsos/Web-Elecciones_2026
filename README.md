@@ -1,6 +1,5 @@
 
-mi resopitorio Robert Isidro
-https://github.com/robertmmlsos/Web-Elecciones_2026.git
+
 
 
 
